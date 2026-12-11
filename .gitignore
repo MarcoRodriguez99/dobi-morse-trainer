@@ -1,0 +1,11 @@
+# Local credentials (copied from DobiMorseTrainer/config.example.h)
+DobiMorseTrainer/config.h
+config.h
+
+# Build & editor artifacts
+.build/
+*.bin
+*.elf
+*.map
+.DS_Store
+Thumbs.db
